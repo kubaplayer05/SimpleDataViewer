@@ -1,0 +1,11 @@
+# LabVIEW per-user / machine-specific files
+*.lvlps
+*.aliases
+
+# Build output
+builds/
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
